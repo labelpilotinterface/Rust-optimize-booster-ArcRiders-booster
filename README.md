@@ -1,3 +1,3 @@
-# Rust-optimize-booster-ArcRiders-booster
+#ArcRiders booster optimize + Rust
 
 DONT LAUNCH ON MAIN ACCOUNT
